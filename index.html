@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vault Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">Vault</a>
+
+    <nav class="nav" id="mainNav">
+      <a href="index.html" class="active">SHOP</a>
+      <a href="artists.html">ARTISTS</a>
+      <a href="drops.html">DROPS</a>
+      <a href="journal.html">JOURNAL</a>
+    </nav>
+
+          <div class="header-icons">
+        <button class="search-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+        <button class="cart-btn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-count">2</span>
+        </button>
+
+
+
+      <button class="burger" id="burgerBtn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="badge">New Collection Drop</span>
+      <h1>ART<br>NOT<br><span>TOYS</span></h1>
+      <p>Curated limited edition figures from the world’s most sought-after contemporary artists.</p>
+      <div class="hero-buttons">
+        <button class="btn primary">Shop Collection</button>
+        <button class="btn secondary">View Artists</button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="assets/images/Kaws.avif" alt="Art Figures">
+      <div class="hero-circle hero-circle--top"></div>
+      <div class="hero-circle hero-circle--bottom"></div>
+    </div>
+  </div>
+</section>
+
+<section class="products">
+  <div class="container">
+    <div class="products-header">
+      <div>
+        <h2>LATEST ARRIVALS</h2>
+        <p>Exclusive drops from the world's premier art toy designers.</p>
+        <p>Limited quantities available</p>
+      </div>
+      <div class="filter">
+        <button class="active">ALL</button>
+        <button>FIGURES</button>
+        <button>PLUSHES</button>
+        <button>PRINTS</button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <div class="center">
+      <a href="#" class="view-all">View Full Archive →</a>
+    </div>
+  </div>
+</section>
+
+<section class="join">
+  <h3>Join The Club</h3>
+  <p>Join our collector's list for early access to limited releases.</p>
+  <form class="join-form">
+    <input type="email" placeholder="ENTER EMAIL">
+    <button type="submit">Join</button>
+  </form>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© 2024 Vault Gallery. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Shipping</a>
+      <a href="#">Returns</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

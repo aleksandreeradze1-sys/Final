@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upcoming Drops — Vault</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-drops">
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Vault</a>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html">SHOP</a>
+        <a href="artists.html">ARTISTS</a>
+        <a href="drops.html" class="active">DROPS</a>
+        <a href="journal.html">JOURNAL</a>
+      </nav>
+
+      <div class="header-icons">
+        <button class="search-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+        <button class="cart-btn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-count">2</span>
+        </button>
+        <button class="burger" id="burgerBtn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="drops-section">
+    <div class="container drops-container">
+      <h1 class="drops-title">Upcoming Drops</h1>
+      <p class="drops-subtitle">Every artist contributes their distinct vision to exclusive, limited-edition collectibles.</p>
+
+      <div class="drops-carousel">
+        <button class="drops-arrow drops-arrow--prev" aria-label="Previous drop">
+          <svg width="14" height="24" viewBox="0 0 14 24" fill="currentColor"><path d="M12 2L2 12l10 10"/></svg>
+        </button>
+
+        <div class="drops-track">
+          <div class="drop-card active" data-index="0">
+            <div class="drop-card__inner">
+              <div class="drop-card__image">
+                <img src="assets/images/kaws5.avif" alt="KAWS The Promise Vinyl Figure and Print">
+              </div>
+              <div class="drop-card__details">
+                <h2 class="drop-card__title">KAWS - "The Promise"</h2>
+                <p class="drop-card__subtitle">Vinyl Figure and Print</p>
+                <p class="drop-card__artist">by KAWS</p>
+                <ul class="drop-card__meta">
+                  <li>
+                    <svg class="drop-card__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                    January 28, 2026
+                  </li>
+                  <li>
+                    <svg class="drop-card__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    12:00 PM EST
+                  </li>
+                </ul>
+                <div class="drop-card__info">
+                  <div class="drop-card__info-col">
+                    <span class="drop-card__label">Edition Size</span>
+                    <span class="drop-card__value">Limited to 100</span>
+                  </div>
+                  <div class="drop-card__info-col">
+                    <span class="drop-card__label">Price</span>
+                    <span class="drop-card__value">$$$</span>
+                  </div>
+                </div>
+                <button type="button" class="drop-card__cta">SET REMINDER</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="drop-card" data-index="1">
+            <div class="drop-card__inner">
+              <div class="drop-card__image">
+                <img src="assets/images/Kaws2.jpg" alt="KAWS Companion Figure">
+              </div>
+              <div class="drop-card__details">
+                <h2 class="drop-card__title">KAWS - "Companion"</h2>
+                <p class="drop-card__subtitle">Open Edition Figure</p>
+                <p class="drop-card__artist">by KAWS</p>
+                <ul class="drop-card__meta">
+                  <li>
+                    <svg class="drop-card__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                    February 14, 2026
+                  </li>
+                  <li>
+                    <svg class="drop-card__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    10:00 AM EST
+                  </li>
+                </ul>
+                <div class="drop-card__info">
+                  <div class="drop-card__info-col">
+                    <span class="drop-card__label">Edition Size</span>
+                    <span class="drop-card__value">Limited to 250</span>
+                  </div>
+                  <div class="drop-card__info-col">
+                    <span class="drop-card__label">Price</span>
+                    <span class="drop-card__value">$$$</span>
+                  </div>
+                </div>
+                <button type="button" class="drop-card__cta">SET REMINDER</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="drops-arrow drops-arrow--next" aria-label="Next drop">
+          <svg width="14" height="24" viewBox="0 0 14 24" fill="currentColor"><path d="M2 2l10 10L2 22"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="join">
+    <h3>Join The Club</h3>
+    <p>Join our collector's list for early access to limited edition releases and gallery events.</p>
+    <form class="join-form">
+      <input type="email" placeholder="ENTER EMAIL">
+      <button type="submit">Join</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2024 Vault Gallery. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

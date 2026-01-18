@@ -1,0 +1,10 @@
+[
+  { "artist": "Jason Freeny", "price": "$$$", "image": "assets/images/Jason freeny 3.jpg" },
+  { "artist": "Hebru Brantley", "price": "$$$", "image": "assets/images/Hebru Brantley2.webp" },
+  { "artist": "Daniel Arsham", "price": "$$$", "image": "assets/images/daniel arsham2.webp" },
+  { "artist": "Superplastic", "price": "$$$", "image": "assets/images/Superplastic.webp" },
+  { "artist": "Bearbrick", "price": "$$$", "image": "assets/images/bearbrick.jpg" },
+  { "artist": "KAWS", "price": "$$$", "image": "assets/images/Kaws3.webp" },
+  { "artist": "Ron English", "price": "$$$", "image": "assets/images/ron english2.webp" },
+  { "artist": "Takashi Murakami", "price": "$$$", "image": "assets/images/takashi murakami2.jpg" }
+]
